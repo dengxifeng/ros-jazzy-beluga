@@ -1,3 +1,9 @@
+ros-jazzy-beluga (2.1.0-1noble1) trixie; urgency=medium
+
+  * Suppress GCC maybe-uninitialized warning and update tests
+
+ -- James Deng <deng.xifeng@163.com>  Sat, 30 May 2026 12:07:07 +0800
+
 ros-jazzy-beluga (2.1.0-1noble) noble; urgency=high
 
   * Beluga compiles with MSVC on Windows (#523 <https://github.com/Ekumen-OS/beluga/issues/523>)
